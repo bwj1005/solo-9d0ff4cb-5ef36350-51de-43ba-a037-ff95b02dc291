@@ -1,0 +1,2 @@
+2026-12-07 20:17:18,186 meter-sim meter-b Modbus TCP on :11503 station_id=2 serial=PMTR0002 input_gaps=[6, 11] input_reg_count=16
+2026-12-07 20:17:22,189 meter-sim station write applied (2 -> 8)

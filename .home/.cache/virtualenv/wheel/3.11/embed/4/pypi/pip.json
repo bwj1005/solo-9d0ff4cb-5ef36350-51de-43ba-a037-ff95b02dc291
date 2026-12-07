@@ -1,0 +1,13 @@
+{
+  "completed": "2026-12-07T20:00:21.974755Z",
+  "periodic": true,
+  "started": "2026-12-07T20:00:17.039109Z",
+  "versions": [
+    {
+      "filename": "pip-26.3-py3-none-any.whl",
+      "found_date": "2026-12-07T20:00:17.328387Z",
+      "release_date": "2026-11-02T20:34:25.000000Z",
+      "source": "periodic"
+    }
+  ]
+}

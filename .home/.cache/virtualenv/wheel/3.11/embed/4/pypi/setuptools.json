@@ -1,0 +1,13 @@
+{
+  "completed": "2026-12-07T20:00:22.336432Z",
+  "periodic": true,
+  "started": "2026-12-07T20:00:17.031571Z",
+  "versions": [
+    {
+      "filename": "setuptools-84.2.1-py3-none-any.whl",
+      "found_date": "2026-12-07T20:00:17.370116Z",
+      "release_date": "2026-10-20T19:01:35.000000Z",
+      "source": "periodic"
+    }
+  ]
+}

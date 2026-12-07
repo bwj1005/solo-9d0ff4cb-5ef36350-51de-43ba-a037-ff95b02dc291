@@ -9,6 +9,10 @@ services:
       STATION_ID: "1"
       MODBUS_PORT: "1502"
       CONTROL_PORT: "9001"
+      # 输入寄存器缺口演练：0..15 窗口中挖掉 4/9/13，
+      # 可直接在 /docs 用 POST /gaps 扫 0-15 查找
+      INPUT_REG_COUNT: "16"
+      INPUT_GAPS: "4,9,13"
 
   meter-b:
     build: ./simulator
@@ -18,6 +22,8 @@ services:
       STATION_ID: "2"
       MODBUS_PORT: "1502"
       CONTROL_PORT: "9001"
+      INPUT_REG_COUNT: "16"
+      INPUT_GAPS: "6,11"
 
   gateway:
     build: ./gateway
